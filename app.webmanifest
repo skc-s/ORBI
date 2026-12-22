@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "ORBI - オルビ - 電脳アクションファンタジー",
+  "short_name": "ORBI",
+  "description": "オルビと世界を修復する電脳アクションファンタジー",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#080d2b",
+  "theme_color": "#080d2b",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./orbi-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./orbi-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
