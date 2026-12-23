@@ -1,7 +1,7 @@
 'use strict'
 // One content-addressed bundle per release and registration scope.
 const assets = {
-  "index.html": "13a5ea88a169b491843b9047d0d1df54d948d94910ff8424f426618afe4a3eb1",
+  "index.html": "a1cec4de7f315c53d8710becc412a68ec7e3b56eafccaa17f085680daca4ad67",
   "app.webmanifest": "8a26ef0125888569b7d390fd587d3bfbd1e35e0935f8ddc26cd12133e18d88f6",
   "orbi-180.png": "faabfece8e23f43148a599553f761f06ae2052bb5becae94c19294af3baf7a8e",
   "orbi-192.png": "cff1a704d6d6d67d7e20bd79dfd9e48a91064d51a6d259c6b3e0930ab6f71d14",
@@ -9,7 +9,7 @@ const assets = {
 }
 const root = self.registration.scope
 const prefix = 'orbi-normal:' + encodeURIComponent(root) + ':'
-const name = prefix + '936a8fac00bf3825'
+const name = prefix + 'e2524f687e56e126'
 const urls = new Map(Object.keys(assets).map(file => [new URL(file,root).href,file]))
 const canonical = new URL('index.html',root).href
 
