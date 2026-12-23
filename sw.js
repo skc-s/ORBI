@@ -3,13 +3,13 @@
 const assets = {
   "index.html": "13a5ea88a169b491843b9047d0d1df54d948d94910ff8424f426618afe4a3eb1",
   "app.webmanifest": "8a26ef0125888569b7d390fd587d3bfbd1e35e0935f8ddc26cd12133e18d88f6",
-  "orbi-180.png": "a3069bef79474cc6074430957471c020f4736ee29af129601f4173dcfbcab634",
-  "orbi-192.png": "f003ea0a00cc3bf4e8e89b03457a7ceff6075ec0462d3e5f8900d9031e9935f6",
-  "orbi-512.png": "ea05f0c3ff3a4e5361d1331963d8ce5e48eb860504fceed83301cfa5bc0fff51"
+  "orbi-180.png": "faabfece8e23f43148a599553f761f06ae2052bb5becae94c19294af3baf7a8e",
+  "orbi-192.png": "cff1a704d6d6d67d7e20bd79dfd9e48a91064d51a6d259c6b3e0930ab6f71d14",
+  "orbi-512.png": "7788a9bc071ea4f87b6315ca90df6c3dfbe86d29450732e453efb64401192ca1"
 }
 const root = self.registration.scope
 const prefix = 'orbi-normal:' + encodeURIComponent(root) + ':'
-const name = prefix + '491bdb693c112f6a'
+const name = prefix + '936a8fac00bf3825'
 const urls = new Map(Object.keys(assets).map(file => [new URL(file,root).href,file]))
 const canonical = new URL('index.html',root).href
 
